@@ -16,7 +16,7 @@
   color: rgb(230, 255, 255);
   font-weight: 700;
   margin-bottom: 1rem;
-  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.5);
+  text-shadow: 0 3px 8px rgb(0, 0, 0);
 }
 
 .about-hero-content p {
