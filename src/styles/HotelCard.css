@@ -1,0 +1,95 @@
+/* ===========================
+   Hotel Card Styles
+=========================== */
+.Hotel-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.Hotel-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* ===========================
+   Image
+=========================== */
+.Hotel-card-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===========================
+   Card Body
+=========================== */
+.Hotel-card-body {
+  padding: 1rem 1.2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.Hotel-card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.Hotel-card-description {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+/* ===========================
+   Footer
+=========================== */
+.Hotel-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.Hotel-card-price {
+  font-weight: 600;
+  color: #007bff;
+  font-size: 1rem;
+}
+
+/* Button */
+.Hotel-card-btn {
+  background-color: #007bff;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.5rem 1.1rem;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  transition: background-color 0.3s ease;
+}
+
+.Hotel-card-btn:hover {
+  background-color: #0056b3;
+}
+
+/* ===========================
+   Responsive Layout
+=========================== */
+@media (min-width: 768px) {
+  .Hotel-card-image img {
+    height: 250px;
+  }
+
+  .Hotel-card-title {
+    font-size: 1.3rem;
+  }
+}

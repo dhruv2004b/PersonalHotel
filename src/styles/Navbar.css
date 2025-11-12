@@ -1,0 +1,137 @@
+/* ===========================
+   Navbar Base Styles
+=========================== */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.8rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ===========================
+   Logo
+=========================== */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.navbar-logo-img {
+  height: 40px;
+  width: auto;
+}
+
+.navbar-logo-text {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #333333;
+}
+
+/* ===========================
+   Hamburger Button
+=========================== */
+.navbar-toggle {
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  color: #333333;
+  cursor: pointer;
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .navbar-toggle {
+    display: none;
+  }
+}
+
+/* ===========================
+   Nav Links
+=========================== */
+.navbar-links {
+  list-style: none;
+  display: none;
+  flex-direction: column;
+  width: 100%;
+  background-color: #ffffff;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  border-top: 1px solid #eee;
+}
+
+.navbar-links.active {
+  display: flex;
+}
+
+.navbar-links li {
+  text-align: center;
+}
+
+.nav-link {
+  display: block;
+  padding: 0.8rem 1rem;
+  color: #333333;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #007bff;
+}
+
+/* Active link */
+.nav-link.active {
+  color: #007bff;
+  font-weight: 600;
+}
+
+/* ===========================
+   Desktop Navigation
+=========================== */
+@media (min-width: 768px) {
+  .navbar-links {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background: none;
+    border: none;
+    width: auto;
+  }
+
+  .navbar-links li {
+    margin: 0 0.5rem;
+  }
+
+  .nav-link {
+    padding: 0.5rem 0.75rem;
+  }
+
+  .nav-link:hover {
+    background: none;
+    color: #007bff;
+  }
+}
+
+/* ===========================
+   Utility
+=========================== */
+body {
+  margin: 0;
+  padding-top: 70px; /* prevents content from hiding behind navbar */
+}

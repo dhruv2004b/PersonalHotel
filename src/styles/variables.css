@@ -1,0 +1,70 @@
+:root {
+  /* =========================
+     Colors
+     ========================= */
+  --color-primary: #0077cc;        /* Main blue for buttons, links */
+  --color-primary-dark: #005fa3;   /* Darker shade for hover */
+  --color-secondary: #ff9900;      /* Accent color */
+  --color-light: #f9f9f9;          /* Background color */
+  --color-dark: #222;              /* Text color */
+  --color-gray: #555;              /* Secondary text */
+  --color-border: #ccc;            /* Form/input borders */
+  --color-white: #fff;
+
+  /* =========================
+     Fonts
+     ========================= */
+  --font-primary: 'Poppins', sans-serif;
+  --font-secondary: 'Roboto', sans-serif;
+
+  /* =========================
+     Font Sizes
+     ========================= */
+  --fs-small: 0.875rem;   /* 14px */
+  --fs-base: 1rem;        /* 16px */
+  --fs-medium: 1.125rem;  /* 18px */
+  --fs-large: 1.5rem;     /* 24px */
+  --fs-xlarge: 2rem;      /* 32px */
+  --fs-xxlarge: 2.5rem;   /* 40px */
+
+  /* =========================
+     Spacing
+     ========================= */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+
+  /* =========================
+     Border Radius
+     ========================= */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
+
+  /* =========================
+     Shadows
+     ========================= */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.2);
+
+  /* =========================
+     Transition
+     ========================= */
+  --transition-fast: 0.2s ease-in-out;
+  --transition-medium: 0.3s ease-in-out;
+  --transition-slow: 0.5s ease-in-out;
+}
+
+/* Optional: Dark mode example */
+/*
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-light: #121212;
+    --color-dark: #f9f9f9;
+    --color-gray: #ccc;
+  }
+}
+*/
